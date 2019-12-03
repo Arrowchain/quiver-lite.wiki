@@ -1,4 +1,4 @@
-Linux (ubuntu 18+)
+Linux (ubuntu 18.04+)
 
 ```
 # build dependencies
@@ -45,6 +45,7 @@ make -j$(nproc) install
 ```
 
 build mxe (cross compiled qt5 for windows)
+note: this takes a long time
 ```
 mkdir ~/github && cd ~/github
 git clone https://github.com/mxe/mxe.git
@@ -55,5 +56,5 @@ make -j$(nproc) MXE_TARGETS=x86_64-w64-mingw32.static qtbase qtwebsockets
 
 build linux & windows
 ```
-QT_STATIC=~/Qt/5.13.2/static/ MXE_PATH=~/github/mxe/usr/bin/ ./src/scripts/mkrelease.sh
+QT_STATIC=~/Qt/5.11.2/static MXE_PATH=~/github/mxe/usr/bin APP_VERSION=1.0.2 ./src/scripts/mkrelease.sh
 ```
