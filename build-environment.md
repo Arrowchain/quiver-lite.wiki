@@ -1,4 +1,4 @@
-Linux (ubuntu 18.04+)
+# Linux (ubuntu 18.04+) and Windows 64
 
 ```
 # build dependencies
@@ -14,7 +14,7 @@ sudo apt install bash bison bzip2 flex  gettext git gperf intltool libc6-dev-i38
 rustup target add x86_64-pc-windows-gnu
 ```
 
-download and compile openssl 1.0.2
+### download and compile openssl 1.0.2
 
 check for latest here: https://www.openssl.org/source/
 
@@ -27,7 +27,7 @@ cd openssl-1.0.2t
 make
 ```
 
-build static qt5
+### build static qt5
 
 download source
 ```
@@ -44,7 +44,7 @@ make -j$(nproc)
 make -j$(nproc) install
 ```
 
-build mxe (cross compiled qt5 for windows)
+### build mxe (cross compiled qt5 for windows)
 note: this takes a long time
 ```
 mkdir ~/github && cd ~/github
@@ -54,7 +54,31 @@ cd mxe
 make -j$(nproc) MXE_TARGETS=x86_64-w64-mingw32.static qtbase qtwebsockets
 ```
 
-build linux & windows
+### build linux & windows
 ```
 QT_STATIC=~/Qt/5.11.2/static MXE_PATH=~/github/mxe/usr/bin APP_VERSION=1.0.2 ./src/scripts/mkrelease.sh
+```
+
+
+# macOS
+
+### install xcode
+```
+install commands tbd
+```
+
+### install qt5
+
+```
+install commands tbd
+```
+
+### install homebrew
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+### install dmg helper lib
+```
+brew install create-dmg
 ```
