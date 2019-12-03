@@ -1,4 +1,4 @@
-Linux
+Linux (ubuntu 18+)
 
 ```
 # build dependencies
