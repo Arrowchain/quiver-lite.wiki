@@ -52,3 +52,8 @@ cd mxe
 
 make -j$(nproc) MXE_TARGETS=x86_64-w64-mingw32.static qtbase qtwebsockets
 ```
+
+build linux & windows
+```
+QT_STATIC=~/Qt/5.13.2/static/ MXE_PATH=~/github/mxe/usr/bin/ ./src/scripts/mkrelease.sh
+```
